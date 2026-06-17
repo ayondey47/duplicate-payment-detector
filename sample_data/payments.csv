@@ -1,0 +1,11 @@
+vendor,amount,invoice,date
+ACME Corp.,1200.00,INV-1001,2026-05-01
+Globex LLC,450.50,G-204,2026-05-02
+Initech,7800.00,IT-55,2026-05-03
+acme corporation,1200.00,inv1001,2026-05-06
+Stark Industries,300.00,SI-9,2026-05-04
+Globex LLC,450.50,G-209,2026-05-05
+Wayne Enterprises,15000.00,WE-1,2026-05-07
+Initech,7800.00,IT-72,2026-05-25
+Stark Industries,300.00,SI-9,2026-05-04
+Umbrella Co,89.99,U-11,2026-05-08
